@@ -4,7 +4,7 @@ Maintain a self-contained Tampermonkey userscript that gives websites configurab
 
 # Current State
 
-- Project is `/Users/meta/Project/Scripts/JavaScript/site-timezone`, owned by AlexbeatsZ.
+- Project is `/Users/meta/Developer/site-timezone`, owned by AlexbeatsZ.
 - Version 1.0.0. Entry and release artifact are `site-timezone.user.js`. No bundling is required.
 - Public repository and update source are `https://github.com/AlexbeatsZ/site-timezone` on main.
 - Default rules give Telegram and local Stapxs QQ Lite port 8081 Asia/Shanghai, and selected US AI platforms America/Los_Angeles.
