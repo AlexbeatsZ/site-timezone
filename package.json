@@ -1,6 +1,6 @@
 {
   "name": "site-timezone",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Configurable per-site timezone userscript with GitHub synchronization",
   "scripts": {

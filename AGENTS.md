@@ -4,8 +4,10 @@ Maintain a self-contained Tampermonkey userscript that gives websites configurab
 
 # Current State
 
+- 2026-12-05: normalize the visible name to Site Timezone and retain the existing raw update URLs, settings keys and runtime unchanged. Multidevice installation is being refreshed.
+
 - Project is `/Users/meta/Developer/site-timezone`, owned by AlexbeatsZ.
-- Version 1.0.0. Entry and release artifact are `site-timezone.user.js`. No bundling is required.
+- Version 1.0.1. Entry and release artifact are `site-timezone.user.js`. No bundling is required.
 - Public repository and update source are `https://github.com/AlexbeatsZ/site-timezone` on main.
 - Default rules give Telegram and local Stapxs QQ Lite port 8081 Asia/Shanghai, and selected US AI platforms America/Los_Angeles.
 - This project is independent of `proxy-timezone-sync`. Users must disable overlapping older timezone scripts when installing.

@@ -29,3 +29,7 @@
 - [GitHub Contents API](https://docs.github.com/en/rest/repos/contents) 的 Base64 内容、文件 SHA 和 Contents 权限。
 - [ECMAScript Date](https://tc39.es/ecma262/multipage/numbers-and-dates.html) 的 UTC、local time 和 DST 消歧语义。
 - 调研了 capta1nLz/ChromeTimezoneSpoofer、faridvatani/timezone-spoofer 及本机 proxy-timezone-sync 的 Date/Intl 覆盖范围，当前实现独立编写。
+
+## 2026-12-05 发布名称
+
+显示名为 Site Timezone，项目、仓库和文件名统一为 site-timezone / site-timezone.user.js。更新/下载 URL 沿用现有公开 Raw 地址。本轮仅发布元数据，不变更时区规则、同步配置和 GM 数据。复用其他项目代码前应重新审查各自的 docs/design。

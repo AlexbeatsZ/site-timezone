@@ -1,7 +1,7 @@
 // ==UserScript==
-// @name         网站时区 · Site Timezone
+// @name         Site Timezone
 // @namespace    https://github.com/AlexbeatsZ/site-timezone
-// @version      1.0.0
+// @version      1.0.1
 // @description  为不同网站指定时区，预设上海 / 洛杉矶，支持规则编辑与 GitHub 配置同步
 // @author       AlexbeatsZ
 // @license      MIT
